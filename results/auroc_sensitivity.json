@@ -1,0 +1,80 @@
+[
+  {
+    "model": "YOLO26n",
+    "arm": "baseline",
+    "auc": 0.7444444444444445,
+    "lo": 0.5,
+    "hi": 0.9388888888888889,
+    "ba_cutoff": 0.4717372953891754,
+    "TP": 7,
+    "FP": 2,
+    "delta": null,
+    "lo_delta": null,
+    "hi_delta": null
+  },
+  {
+    "model": "YOLO26n",
+    "arm": "diverse",
+    "auc": 0.8222222222222222,
+    "lo": 0.6333333333333333,
+    "hi": 0.9611111111111111,
+    "ba_cutoff": 0.19578216969966888,
+    "TP": 7,
+    "FP": 4,
+    "delta": 0.07777777777777772,
+    "lo_delta": -0.05555555555555558,
+    "hi_delta": 0.25
+  },
+  {
+    "model": "FasterRCNN_ResNet50_FPN_v2",
+    "arm": "baseline",
+    "auc": 0.9555555555555556,
+    "lo": 0.8666666666666667,
+    "hi": 1.0,
+    "ba_cutoff": 0.98023921251297,
+    "TP": 8,
+    "FP": 0,
+    "delta": null,
+    "lo_delta": null,
+    "hi_delta": null
+  },
+  {
+    "model": "FasterRCNN_ResNet50_FPN_v2",
+    "arm": "diverse",
+    "auc": 0.9666666666666667,
+    "lo": 0.8888888888888888,
+    "hi": 1.0,
+    "ba_cutoff": 0.6789332032203674,
+    "TP": 8,
+    "FP": 1,
+    "delta": 0.011111111111111072,
+    "lo_delta": -0.061111111111111005,
+    "hi_delta": 0.0888888888888889
+  },
+  {
+    "model": "RF_DETR_Nano",
+    "arm": "baseline",
+    "auc": 0.9388888888888889,
+    "lo": 0.8222222222222222,
+    "hi": 1.0,
+    "ba_cutoff": 0.8994592428207397,
+    "TP": 7,
+    "FP": 2,
+    "delta": null,
+    "lo_delta": null,
+    "hi_delta": null
+  },
+  {
+    "model": "RF_DETR_Nano",
+    "arm": "diverse",
+    "auc": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "ba_cutoff": 0.4074040651321411,
+    "TP": 10,
+    "FP": 0,
+    "delta": 0.061111111111111116,
+    "lo_delta": 0.0,
+    "hi_delta": 0.1777777777777778
+  }
+]

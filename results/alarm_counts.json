@@ -1,0 +1,562 @@
+[
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_baseline",
+    "panel": "BDFD9 hole",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 10
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_baseline",
+    "panel": "BDFD9 visible_stain",
+    "positive": 1,
+    "photos": 34,
+    "flagged": 34
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_baseline",
+    "panel": "ISL-Knit empty",
+    "positive": 0,
+    "photos": 20,
+    "flagged": 6
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_baseline",
+    "panel": "ISL-Knit hole",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 3
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_baseline",
+    "panel": "ISL-Knit oil spot",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 7
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_baseline",
+    "panel": "StitchingNet 0. Normal",
+    "positive": 0,
+    "photos": 40,
+    "flagged": 2
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_baseline",
+    "panel": "StitchingNet 1. Skipped stitch",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 0
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_baseline",
+    "panel": "StitchingNet 10. Overlapped stitch",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 0
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_baseline",
+    "panel": "StitchingNet 2. Broken stitch",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 1
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_baseline",
+    "panel": "StitchingNet 4. Crooked seam",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 0
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_baseline",
+    "panel": "cal",
+    "positive": 0,
+    "photos": 10,
+    "flagged": 2
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_baseline",
+    "panel": "cal",
+    "positive": 1,
+    "photos": 20,
+    "flagged": 17
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_baseline",
+    "panel": "panel",
+    "positive": 0,
+    "photos": 18,
+    "flagged": 5
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_baseline",
+    "panel": "panel",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 9
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_baseline",
+    "panel": "stress",
+    "positive": 0,
+    "photos": 22,
+    "flagged": 3
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_diverse",
+    "panel": "cal",
+    "positive": 0,
+    "photos": 10,
+    "flagged": 2
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_diverse",
+    "panel": "cal",
+    "positive": 1,
+    "photos": 20,
+    "flagged": 13
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_diverse",
+    "panel": "panel",
+    "positive": 0,
+    "photos": 18,
+    "flagged": 1
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_diverse",
+    "panel": "panel",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 9
+  },
+  {
+    "run": "FasterRCNN_ResNet50_FPN_v2_20261213_diverse",
+    "panel": "stress",
+    "positive": 0,
+    "photos": 22,
+    "flagged": 4
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_baseline",
+    "panel": "BDFD9 hole",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 10
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_baseline",
+    "panel": "BDFD9 visible_stain",
+    "positive": 1,
+    "photos": 34,
+    "flagged": 34
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_baseline",
+    "panel": "ISL-Knit empty",
+    "positive": 0,
+    "photos": 20,
+    "flagged": 9
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_baseline",
+    "panel": "ISL-Knit hole",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 7
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_baseline",
+    "panel": "ISL-Knit oil spot",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 8
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_baseline",
+    "panel": "StitchingNet 0. Normal",
+    "positive": 0,
+    "photos": 40,
+    "flagged": 5
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_baseline",
+    "panel": "StitchingNet 1. Skipped stitch",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 1
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_baseline",
+    "panel": "StitchingNet 10. Overlapped stitch",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 4
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_baseline",
+    "panel": "StitchingNet 2. Broken stitch",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 5
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_baseline",
+    "panel": "StitchingNet 4. Crooked seam",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 2
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_baseline",
+    "panel": "cal",
+    "positive": 0,
+    "photos": 10,
+    "flagged": 5
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_baseline",
+    "panel": "cal",
+    "positive": 1,
+    "photos": 20,
+    "flagged": 19
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_baseline",
+    "panel": "panel",
+    "positive": 0,
+    "photos": 18,
+    "flagged": 3
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_baseline",
+    "panel": "panel",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 10
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_baseline",
+    "panel": "stress",
+    "positive": 0,
+    "photos": 22,
+    "flagged": 4
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_diverse",
+    "panel": "cal",
+    "positive": 0,
+    "photos": 10,
+    "flagged": 3
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_diverse",
+    "panel": "cal",
+    "positive": 1,
+    "photos": 20,
+    "flagged": 18
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_diverse",
+    "panel": "panel",
+    "positive": 0,
+    "photos": 18,
+    "flagged": 0
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_diverse",
+    "panel": "panel",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 10
+  },
+  {
+    "run": "RF_DETR_Nano_20261213_diverse",
+    "panel": "stress",
+    "positive": 0,
+    "photos": 22,
+    "flagged": 3
+  },
+  {
+    "run": "YOLO26n_20261213_baseline",
+    "panel": "BDFD9 hole",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 7
+  },
+  {
+    "run": "YOLO26n_20261213_baseline",
+    "panel": "BDFD9 visible_stain",
+    "positive": 1,
+    "photos": 34,
+    "flagged": 34
+  },
+  {
+    "run": "YOLO26n_20261213_baseline",
+    "panel": "ISL-Knit empty",
+    "positive": 0,
+    "photos": 20,
+    "flagged": 5
+  },
+  {
+    "run": "YOLO26n_20261213_baseline",
+    "panel": "ISL-Knit hole",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 3
+  },
+  {
+    "run": "YOLO26n_20261213_baseline",
+    "panel": "ISL-Knit oil spot",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 4
+  },
+  {
+    "run": "YOLO26n_20261213_baseline",
+    "panel": "StitchingNet 0. Normal",
+    "positive": 0,
+    "photos": 40,
+    "flagged": 12
+  },
+  {
+    "run": "YOLO26n_20261213_baseline",
+    "panel": "StitchingNet 1. Skipped stitch",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 2
+  },
+  {
+    "run": "YOLO26n_20261213_baseline",
+    "panel": "StitchingNet 10. Overlapped stitch",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 2
+  },
+  {
+    "run": "YOLO26n_20261213_baseline",
+    "panel": "StitchingNet 2. Broken stitch",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 4
+  },
+  {
+    "run": "YOLO26n_20261213_baseline",
+    "panel": "StitchingNet 4. Crooked seam",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 2
+  },
+  {
+    "run": "YOLO26n_20261213_baseline",
+    "panel": "cal",
+    "positive": 0,
+    "photos": 10,
+    "flagged": 3
+  },
+  {
+    "run": "YOLO26n_20261213_baseline",
+    "panel": "cal",
+    "positive": 1,
+    "photos": 20,
+    "flagged": 14
+  },
+  {
+    "run": "YOLO26n_20261213_baseline",
+    "panel": "panel",
+    "positive": 0,
+    "photos": 18,
+    "flagged": 4
+  },
+  {
+    "run": "YOLO26n_20261213_baseline",
+    "panel": "panel",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 7
+  },
+  {
+    "run": "YOLO26n_20261213_baseline",
+    "panel": "stress",
+    "positive": 0,
+    "photos": 22,
+    "flagged": 0
+  },
+  {
+    "run": "YOLO26n_20261213_diverse",
+    "panel": "cal",
+    "positive": 0,
+    "photos": 10,
+    "flagged": 2
+  },
+  {
+    "run": "YOLO26n_20261213_diverse",
+    "panel": "cal",
+    "positive": 1,
+    "photos": 20,
+    "flagged": 9
+  },
+  {
+    "run": "YOLO26n_20261213_diverse",
+    "panel": "panel",
+    "positive": 0,
+    "photos": 18,
+    "flagged": 2
+  },
+  {
+    "run": "YOLO26n_20261213_diverse",
+    "panel": "panel",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 7
+  },
+  {
+    "run": "YOLO26n_20261213_diverse",
+    "panel": "stress",
+    "positive": 0,
+    "photos": 22,
+    "flagged": 1
+  },
+  {
+    "run": "YOLO26n_20261214_baseline",
+    "panel": "cal",
+    "positive": 0,
+    "photos": 10,
+    "flagged": 1
+  },
+  {
+    "run": "YOLO26n_20261214_baseline",
+    "panel": "cal",
+    "positive": 1,
+    "photos": 20,
+    "flagged": 14
+  },
+  {
+    "run": "YOLO26n_20261214_baseline",
+    "panel": "panel",
+    "positive": 0,
+    "photos": 18,
+    "flagged": 1
+  },
+  {
+    "run": "YOLO26n_20261214_baseline",
+    "panel": "panel",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 8
+  },
+  {
+    "run": "YOLO26n_20261214_baseline",
+    "panel": "stress",
+    "positive": 0,
+    "photos": 22,
+    "flagged": 2
+  },
+  {
+    "run": "YOLO26n_20261214_diverse",
+    "panel": "cal",
+    "positive": 0,
+    "photos": 10,
+    "flagged": 2
+  },
+  {
+    "run": "YOLO26n_20261214_diverse",
+    "panel": "cal",
+    "positive": 1,
+    "photos": 20,
+    "flagged": 9
+  },
+  {
+    "run": "YOLO26n_20261214_diverse",
+    "panel": "panel",
+    "positive": 0,
+    "photos": 18,
+    "flagged": 2
+  },
+  {
+    "run": "YOLO26n_20261214_diverse",
+    "panel": "panel",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 7
+  },
+  {
+    "run": "YOLO26n_20261214_diverse",
+    "panel": "stress",
+    "positive": 0,
+    "photos": 22,
+    "flagged": 0
+  },
+  {
+    "run": "YOLO26n_20261215_baseline",
+    "panel": "cal",
+    "positive": 0,
+    "photos": 10,
+    "flagged": 2
+  },
+  {
+    "run": "YOLO26n_20261215_baseline",
+    "panel": "cal",
+    "positive": 1,
+    "photos": 20,
+    "flagged": 12
+  },
+  {
+    "run": "YOLO26n_20261215_baseline",
+    "panel": "panel",
+    "positive": 0,
+    "photos": 18,
+    "flagged": 2
+  },
+  {
+    "run": "YOLO26n_20261215_baseline",
+    "panel": "panel",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 6
+  },
+  {
+    "run": "YOLO26n_20261215_baseline",
+    "panel": "stress",
+    "positive": 0,
+    "photos": 22,
+    "flagged": 1
+  },
+  {
+    "run": "YOLO26n_20261215_diverse",
+    "panel": "cal",
+    "positive": 0,
+    "photos": 10,
+    "flagged": 3
+  },
+  {
+    "run": "YOLO26n_20261215_diverse",
+    "panel": "cal",
+    "positive": 1,
+    "photos": 20,
+    "flagged": 14
+  },
+  {
+    "run": "YOLO26n_20261215_diverse",
+    "panel": "panel",
+    "positive": 0,
+    "photos": 18,
+    "flagged": 2
+  },
+  {
+    "run": "YOLO26n_20261215_diverse",
+    "panel": "panel",
+    "positive": 1,
+    "photos": 10,
+    "flagged": 7
+  },
+  {
+    "run": "YOLO26n_20261215_diverse",
+    "panel": "stress",
+    "positive": 0,
+    "photos": 22,
+    "flagged": 0
+  }
+]

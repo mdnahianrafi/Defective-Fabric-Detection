@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fabric inspection</title>
+<style>
+:root { color-scheme: light; --ink:#152a31; --muted:#51646a; --line:#d9e1db; --paper:#f2f5ef; --accent:#246251; --white:#fff; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.55 "Segoe UI",system-ui,sans-serif; }
+header { padding:26px max(24px,calc((100vw - 1220px)/2)); background:#133c36; color:#fff; }
+h1 { margin:0; font-size:clamp(29px,5vw,48px); letter-spacing:-.045em; }
+header p { margin:5px 0 0; color:#d9ede4; }
+main { max-width:1268px; margin:auto; padding:24px; }
+.layout { display:grid; grid-template-columns:minmax(255px, .78fr) minmax(0,2.15fr); gap:18px; align-items:start; }
+.card { border:1px solid var(--line); background:var(--white); padding:20px; border-radius:10px; }
+h2,h3,p { margin-top:0; }
+h2 { margin-bottom:12px; font-size:22px; letter-spacing:-.025em; }
+h3 { font-size:16px; margin-bottom:6px; }
+fieldset { border:0; padding:0; margin:0 0 18px; }
+legend,label.field { font-weight:650; display:block; margin-bottom:6px; }
+.model { display:flex; gap:9px; align-items:center; padding:9px 10px; border:1px solid var(--line); border-radius:6px; margin-top:6px; cursor:pointer; }
+.model:has(input:checked) { background:#e4f2e9; border-color:#588572; }
+input { accent-color:var(--accent); }
+input[type=file],input[type=number] { max-width:100%; }
+input[type=number] { width:100%; padding:8px 10px; border-radius:6px; border:1px solid #9aac9e; font:inherit; }
+small,.subtle { color:var(--muted); }
+small { display:block; margin:5px 0 15px; }
+button { width:100%; margin-top:9px; background:var(--accent); border:0; color:white; font:bold 16px "Segoe UI",system-ui; padding:12px; border-radius:6px; cursor:pointer; }
+button:disabled { opacity:.6; cursor:wait; }
+:focus-visible { outline:3px solid #bf5d1a; outline-offset:3px; }
+.toolbar { display:flex; flex-wrap:wrap; align-items:center; gap:6px 22px; justify-content:space-between; margin-bottom:14px; }
+.toolbar h2 { margin:0; }
+#details { margin:0; font-size:14px; }
+#photoView { display:grid; place-items:center; background:#e8eee6; border:1px solid var(--line); padding:12px; min-height:270px; border-radius:7px; }
+#stage { display:block; max-width:100%; position:relative; }
+#stage[hidden] { display:none; }
+#stage img { display:block; max-width:100%; max-height:58vh; width:auto; height:auto; }
+#stage svg { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+#verdict { margin:0 0 14px; padding:12px 14px; border:1px solid var(--line); border-radius:7px; background:#f7f9f6; }
+#status { display:block; color:inherit; font-size:20px; font-weight:700; }
+#verdictDetail { display:block; margin-top:2px; font-size:14px; }
+#verdict[data-kind=error] { color:#842c23; background:#fff0ed; border-color:#ecc9c2; }
+#verdict[data-kind=defect] { color:#853712; background:#fff1e4; border-color:#eacbb7; }
+#verdict[data-kind=clear] { color:#394d55; background:#edf2f4; border-color:#ccd9df; }
+#rows { margin:10px 0 0; padding:0; list-style:none; }
+#rows li { display:flex; justify-content:space-between; align-items:center; gap:12px; border-top:1px solid var(--line); padding:8px 4px; }
+#rows strong { font-size:14px; text-align:right; }
+.marker { display:inline-grid; place-items:center; min-width:26px; font-size:12px; font-weight:700; border-radius:4px; color:#fff; margin-right:8px; padding:1px 4px; }
+footer { margin-top:14px; font-size:14px; }
+@media(max-width:730px) { .layout { grid-template-columns:1fr; } main { padding:14px; } #photoView { min-height:175px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Fabric inspection</h1>
+  <p>Upload a fabric photo and compare predictions from the three study detectors.</p>
+</header>
+<main>
+<div class="layout">
+  <section class="card" aria-labelledby="setup">
+    <h2 id="setup">Inspection settings</h2>
+    <form id="inspection">
+      <label class="field" for="photo">Fabric photograph</label>
+      <input id="photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" required>
+      <small>JPG, PNG or WebP, up to 12 MB</small>
+      <fieldset>
+        <legend>Detector</legend>
+        <label class="model"><input name="model" value="yolo" type="radio" checked> YOLO26n</label>
+        <label class="model"><input name="model" value="faster" type="radio"> Faster R-CNN</label>
+        <label class="model"><input name="model" value="rf" type="radio"> RF-DETR Nano</label>
+      </fieldset>
+      <button id="submit" type="submit">Inspect photo</button>
+    </form>
+  </section>
+  <section class="card" aria-labelledby="result">
+    <div class="toolbar">
+      <h2 id="result">Inspection result</h2>
+      <p id="details" class="subtle"></p>
+    </div>
+    <div id="verdict" role="status" aria-live="polite" aria-atomic="true">
+      <strong id="status">Ready for a photo.</strong>
+      <span id="verdictDetail" hidden></span>
+    </div>
+    <div id="photoView">
+      <span id="empty" class="subtle">Select a fabric photograph to preview it here.</span>
+      <div id="stage" hidden>
+        <img id="preview" alt="Fabric photograph being inspected">
+        <svg id="overlay" aria-hidden="true"></svg>
+      </div>
+    </div>
+    <ul id="rows" aria-label="Detected regions"></ul>
+  </section>
+</div>
+<footer class="subtle">The demo uses the study’s baseline models and fixed 25% confidence cutoff.</footer>
+</main>
+<script>
+const form = document.querySelector('#inspection');
+const photo = document.querySelector('#photo');
+const status = document.querySelector('#status');
+const verdict = document.querySelector('#verdict');
+const verdictDetail = document.querySelector('#verdictDetail');
+const button = document.querySelector('#submit');
+const stage = document.querySelector('#stage');
+const preview = document.querySelector('#preview');
+const overlay = document.querySelector('#overlay');
+const rows = document.querySelector('#rows');
+const details = document.querySelector('#details');
+const empty = document.querySelector('#empty');
+const colors = ['#8f381b', '#125d5f', '#50418d', '#395e22', '#713355'];
+let objectUrl;
+let requestNumber = 0;
+let pending;
+
+function svgNode(name, attrs) {
+  const node = document.createElementNS('http://www.w3.org/2000/svg', name);
+  for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
+  return node;
+}
+
+function say(text, kind = '', detail = '') {
+  status.textContent = text;
+  verdict.dataset.kind = kind;
+  verdictDetail.textContent = detail;
+  verdictDetail.hidden = !detail;
+}
+
+function clearResult() {
+  rows.replaceChildren();
+  overlay.replaceChildren();
+  details.textContent = '';
+}
+
+photo.addEventListener('change', () => {
+  requestNumber += 1;
+  pending?.abort();
+  clearResult();
+  if (objectUrl) URL.revokeObjectURL(objectUrl);
+  const file = photo.files[0];
+  stage.hidden = !file;
+  empty.hidden = Boolean(file);
+  if (file) {
+    objectUrl = URL.createObjectURL(file);
+    preview.src = objectUrl;
+  } else {
+    preview.removeAttribute('src');
+  }
+  button.disabled = false;
+  say(file ? 'Photo ready. Choose a detector and select Inspect photo.' : 'Ready for a photo.');
+});
+
+function formatPercent(score) {
+  return (score * 100).toFixed(2) + '%';
+}
+
+function render(data) {
+  clearResult();
+  preview.src = 'data:image/jpeg;base64,' + data.image;
+  stage.hidden = false;
+  empty.hidden = true;
+  details.textContent = data.model;
+  overlay.setAttribute('viewBox', '0 0 ' + data.width + ' ' + data.height);
+  const count = data.detections.length;
+  if (count) {
+    say('Potential defect flagged', 'defect', count + (count === 1 ? ' region detected.' : ' regions detected.'));
+  } else {
+    say('No defect flagged', 'clear', 'No predicted box reached the ' + formatPercent(data.threshold) + ' cutoff. Inspect the fabric if a defect is visible.');
+  }
+  data.detections.forEach((item, index) => {
+    const [x, y, x2, y2] = item.box.map((v, i) => v * (i % 2 ? data.height : data.width));
+    const color = colors[index % colors.length];
+    for (const [stroke, width] of [['#fff', 4], [color, 2]]) {
+      overlay.append(svgNode('rect', {x, y, width: x2 - x, height: y2 - y,
+        stroke, 'stroke-width': width, 'vector-effect': 'non-scaling-stroke', fill: 'none'}));
+    }
+    const scale = Math.max(data.width, data.height) / 700;
+    const badgeY = Math.max(0, y - 20 * scale);
+    overlay.append(svgNode('rect', {x, y:badgeY, width:30 * scale,
+      height:20 * scale, rx:3 * scale, fill:color}));
+    const tag = svgNode('text', {x:x + 15 * scale, y:badgeY + 14 * scale,
+      'font-size':13 * scale, 'text-anchor':'middle', fill:'#fff'});
+    tag.textContent = index + 1;
+    overlay.append(tag);
+    const li = document.createElement('li');
+    const description = document.createElement('span');
+    const marker = document.createElement('span');
+    marker.className = 'marker';
+    marker.style.background = color;
+    marker.textContent = index + 1;
+    description.append(marker, document.createTextNode(item.label));
+    const score = document.createElement('strong');
+    score.textContent = 'Confidence ' + formatPercent(item.score);
+    li.append(description, score);
+    rows.append(li);
+  });
+}
+
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  const thisRequest = ++requestNumber;
+  pending?.abort();
+  pending = new AbortController();
+  clearResult();
+  button.disabled = true;
+  say('Running the selected detector…');
+  try {
+    const fields = new FormData(form);
+    const result = await fetch('/inspect', { method:'POST', body:fields,
+      signal:pending.signal, headers:{'X-Fabric-Demo':'1'} });
+    const data = await result.json();
+    if (thisRequest !== requestNumber) return;
+    if (!result.ok) throw new Error(data.error);
+    render(data);
+  } catch (error) {
+    if (thisRequest === requestNumber) say(error.message || 'Inspection failed.', 'error');
+  } finally {
+    if (thisRequest === requestNumber) button.disabled = false;
+  }
+});
+
+form.addEventListener('change', event => {
+  if (!photo.files.length || event.target.name !== 'model') return;
+  if (form.reportValidity()) form.requestSubmit();
+});
+</script>
+</body>
+</html>

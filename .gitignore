@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.env
+.env.*
+*.pt
+*.pth
+*.ckpt
+*.zip
+*.tar
+*.tar.gz
+raw/
+datasets/
+inputs/
+figures/

@@ -1,0 +1,22 @@
+detector,source,group,photos,alerts,localized,typed_localized
+yolo,BDFD9,hole,10,7,1,0
+yolo,BDFD9,visible_stain,34,34,33,33
+yolo,StitchingNet,0. Normal,40,12,,
+yolo,StitchingNet,sewing,40,10,,
+yolo,ISL-Knit,empty,20,5,,
+yolo,ISL-Knit,oil spot,10,4,,
+yolo,ISL-Knit,hole,10,3,,
+faster,BDFD9,hole,10,10,8,7
+faster,BDFD9,visible_stain,34,34,33,33
+faster,StitchingNet,0. Normal,40,2,,
+faster,StitchingNet,sewing,40,1,,
+faster,ISL-Knit,empty,20,6,,
+faster,ISL-Knit,oil spot,10,7,,
+faster,ISL-Knit,hole,10,3,,
+rf,BDFD9,hole,10,10,6,0
+rf,BDFD9,visible_stain,34,34,33,33
+rf,StitchingNet,0. Normal,40,5,,
+rf,StitchingNet,sewing,40,12,,
+rf,ISL-Knit,empty,20,9,,
+rf,ISL-Knit,oil spot,10,8,,
+rf,ISL-Knit,hole,10,7,,

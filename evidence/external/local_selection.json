@@ -1,0 +1,746 @@
+[
+ [
+  "BDFD9",
+  "hole",
+  "BDFD9_v3/test/images/BDFD9_0206.webp",
+  "3a9b05268864e506df14140c5105118d646a14b70cd77e68acfc7d469dc23b51"
+ ],
+ [
+  "BDFD9",
+  "hole",
+  "BDFD9_v3/train/images/BDFD9_0210.webp",
+  "2e080b6726fde692d4ee0ef8b6010cc02a3d11bfc3dfe483c7d8e53ffc4038c6"
+ ],
+ [
+  "BDFD9",
+  "hole",
+  "BDFD9_v3/train/images/BDFD9_0215.webp",
+  "7ab01d304abfedbcb84bcc603756ef90ebc41d8084d3bf6cca540bfe6d36ab26"
+ ],
+ [
+  "BDFD9",
+  "hole",
+  "BDFD9_v3/train/images/BDFD9_0222.webp",
+  "8c9a29a0afc29906e7787d91199c3d12e4705f660bd7a4c33461ffa76abe2e80"
+ ],
+ [
+  "BDFD9",
+  "hole",
+  "BDFD9_v3/train/images/BDFD9_0224.webp",
+  "0691156277479f46ca23df668170773f825cd09c59d74b1d8eca439917373f3d"
+ ],
+ [
+  "BDFD9",
+  "hole",
+  "BDFD9_v3/train/images/BDFD9_0230.webp",
+  "bf38de540c53850c6981f4952ecfbee6a0cbbc829d01097fab1d587cdaa117b4"
+ ],
+ [
+  "BDFD9",
+  "hole",
+  "BDFD9_v3/train/images/BDFD9_0235.webp",
+  "b38409bfdacc051c57fef23efa4ed722d15361bdc519b0415c3e27797c9be0ed"
+ ],
+ [
+  "BDFD9",
+  "hole",
+  "BDFD9_v3/train/images/BDFD9_0239.webp",
+  "a9f8773cc893ca2f48b45985394725dc2732f9d7c15c2af42194ba3b9e60edd7"
+ ],
+ [
+  "BDFD9",
+  "hole",
+  "BDFD9_v3/train/images/BDFD9_0247.webp",
+  "ef74fe988e9ffb035fb4ca58a1f9f3b605fecb61e94479dade7ac8110beb2189"
+ ],
+ [
+  "BDFD9",
+  "hole",
+  "BDFD9_v3/valid/images/BDFD9_0252.webp",
+  "079992a5aaf6bd7d746680223aa6d9ff73285b7af217d4d4ff074293f1b17c10"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0717.jpg",
+  "34f541ffcbf24fa2e005f12295034be254c74b9d67df14c474904b34e9704c3a"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0719.jpg",
+  "d8d925de37cffa345b8d9c5df3ae13fbec12c36e05ad8f205b5f6c5d27ed16d2"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0720.jpg",
+  "6a9a851f829b36b966d65c3f815828a395fb26f44d2a280085f188e240e3d6f3"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0722.jpg",
+  "c6380d6a743ab29ad8a495efe356f9894892b67a2cf2ea8069aa39bb6722a47d"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0723.jpg",
+  "986a81cb71e787c8819996fc1617678146e25433fffe04466affb773b367cefe"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/test/images/BDFD9_0724.jpg",
+  "0f42967539f4041443f053abdc01e35226a5fc8a1a1978f9ccfdb00481116f39"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0725.jpg",
+  "c71903ce2c851709cef217c680c7ffd2625f5ba37cc1b98fa9f2b90762003510"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0726.jpg",
+  "521ea1c7ab9ecdd02b17bd0b4aeac0cfcfb2fe36a168868bc1ca8247b15852cb"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0728.jpg",
+  "1996739edd4f9a497b9fba573d819581f20e8f59d47fbf115f32515198f3c175"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0730.jpg",
+  "60e3037582f3fac65693c24ed66be4d069c8d0a853ef3cd60cfc415105d390b0"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0731.jpg",
+  "4cb856a24c52a01012afbea99ef3075378c7d302f919bed6c5485748327dadca"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/test/images/BDFD9_0732.jpg",
+  "9b122c0ed1e7b60d5e10e3e7f216bfc5c3c4bd41bd82182fd234404be33aed11"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/test/images/BDFD9_0733.jpg",
+  "b6203a145adb02ef01d1a48d1d8e18c0ca14588994cdb7f8cfd4857a7a3a45b9"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/test/images/BDFD9_0735.jpg",
+  "94faa7242bd6183c4f90f1a6fc3b9127be85f1f3e5591d386509f4addfc4e99b"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/test/images/BDFD9_0736.jpg",
+  "7fc72d7204e6fc57e6c2f4cd34b8bb54543d5db040470676088fc305949e7553"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/test/images/BDFD9_0737.jpg",
+  "997d641bb343e7d26c4e3fa5dbbc83a530fab3b3de0e0249217c240d45a1bfcc"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/test/images/BDFD9_0738.jpg",
+  "1b7da3949cd5f40c9104f122bdfafceb2ff480c00976c2e153218befe7f0b7ff"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0741.jpg",
+  "566a4e650568e9c6f0a013cc80872e44d979b4d4263326c59c2474118c9da975"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0747.jpg",
+  "016e38c5c2a5f19ff334d7b550a77d8b87bd8ab39d0757ddd665eee3b18987e5"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0755.jpg",
+  "aa8136babef3ee57818204dac02c0519ba907ad70100738b559539bbda85df88"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0756.jpg",
+  "9263e27caa3c740ba0df35fad127cb38450369e6d57c9fe9b4615f92440172a8"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0762.jpg",
+  "82bc3b06da2483a94da3a6ad69773233c959e56e58af0ba7c0ab1efb477bb90e"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0763.jpg",
+  "32422256d6d029a46e86d6ac82a54687db69d8540e22caf9f25dda9e18bf0cf6"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0768.jpg",
+  "86ae1a736524a984bce753fc81df584bde0e85c8c72a1b5697296f3f01c6b75f"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0769.jpg",
+  "86ce58985b2b49e732cb298badeb07389ea41a4e0ddf24a31892e70698956ca6"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0773.jpg",
+  "00a706cffdd89ba96fcc82085b5b00bd97fc7469c88a8d79300eaf0946507c20"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0774.jpg",
+  "1520dc5ab7d87404f793e037c9eb6ebe475223d605dc8f7dfd5e55ebd8337d75"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0777.jpg",
+  "e69c41b78ebdf77d29f83b68597d6af444f991e2d5fa087f0fabbe1cae08d49e"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0780.jpg",
+  "f6c206448bf673afade781b34c635b99599b941c76ff9be2e3b6fc53d522957f"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0781.jpg",
+  "b5384d9dbf3c48d132cf5d5bb7ebc67fad724524673fa98db53c0400408f4635"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0783.jpg",
+  "293dbe513d1fe493184d4ffcb052c9e95488d7c7421b46f38586f4870e102075"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/test/images/BDFD9_0784.jpg",
+  "c23f2016346a2718c9896dbd1815b8d666f862f418aa26029ed253dc20485798"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0788.jpg",
+  "2e40c7bd275587e14b91895e80ad354937bf5d0af145d3e0ffdb1378ea8304fd"
+ ],
+ [
+  "BDFD9",
+  "visible_stain",
+  "BDFD9_v3/train/images/BDFD9_0795.jpg",
+  "7edd36dd9b37558f2bff5b743b51835446ffd31d22f8ccf73519337a18ffc2d6"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/K. Polyester (coated)-Core/0. Normal/image/K_00_129.jpg",
+  "a4a4ce631d2fc9f31ab44bb376cda196fb29b34f61a3e9319c898b6f0080a6c0"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/E. Polyester-Poly/0. Normal/image/E_00_021.jpg",
+  "284387b75f4e006ede93e07d4cd63691e36432c167791ff7a2779fc4e7485b5f"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/I. Jacquard-Poly/0. Normal/image/I_00_011.jpg",
+  "e53de61e8059fab198fd1415168cc615900b82329cd02daf8a6e34fd27ae2502"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/J. Oxford-Core/0. Normal/image/J_00_242.jpg",
+  "074a112bb884b3d93168b3871dfa4879b34f29fbdfadc335b95bdb293d650ae7"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/B. Linen-Poly/0. Normal/image/B_00_173.jpg",
+  "007ce2998d6577ef3be53bbdb329f071e9de374b998e005764fcdce90bac336c"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/H. Nylon-Core/0. Normal/image/H_00_089.jpg",
+  "3d7a5b6943e33bbe1a5a42d024a26c598122846fd78d2564352f6a66d50b42e0"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/F. Satin-Core/0. Normal/image/F_00_055.jpg",
+  "58779fa262492311fd227591c8924d5cab0ea2311f3a9950b88341686f12cbfb"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/K. Polyester (coated)-Core/0. Normal/image/K_00_098.jpg",
+  "a46ddab1185efd1b60172809adb2023e908ddeb98dfd8043e8356d4541379f33"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/K. Polyester (coated)-Core/0. Normal/image/K_00_199.jpg",
+  "b5af3b5865d3b3c5bab263d621bb65e13788bf92d2c20f5f6ec6236f31fe7cdd"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/H. Nylon-Core/0. Normal/image/H_00_107.jpg",
+  "9390dddf928532d22803439c98c4a46d5f90d95a1e1700883a2d5f8ab2d41a3b"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/G. Chiffon-Poly/0. Normal/image/G_00_081.jpg",
+  "3c7b46e5591ec41cecafe74fc3e00aed9247d71bc65256e05976048b14950e8b"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/G. Chiffon-Poly/0. Normal/image/G_00_166.jpg",
+  "68daedcc04e0084a2353d3cb1be3ba0d0e2cd7f9a002fd1428ed8523349c9d7f"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/K. Polyester (coated)-Core/0. Normal/image/K_00_196.jpg",
+  "eb9173a5b8af2657182fefb3d115f296d24821c74c03488c9398443f3e7e6207"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/K. Polyester (coated)-Core/0. Normal/image/K_00_035.jpg",
+  "f0364b0129a3f6fbabe4c3db0f7d49d78f3d393585ffb3e4688083db0e576302"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/H. Nylon-Core/0. Normal/image/H_00_012.jpg",
+  "a7aa4ec81cc3d3b20cf747f9f135531db858f7a9c30d8a953302c620f2508354"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/F. Satin-Core/0. Normal/image/F_00_151.jpg",
+  "73f7b82cbe6e679b7ba4b9a37a03a1df8529f5fcefcb9a4d48deda0b087b0519"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/I. Jacquard-Poly/0. Normal/image/I_00_016.jpg",
+  "4a31b43adadc55344576efb5f8a1d58976684b1e6e15d6e206185e761ab06398"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/K. Polyester (coated)-Core/0. Normal/image/K_00_078.jpg",
+  "c8f7ef678253f033f35723ddd5944924357dd3162bf262273db1601928b7b829"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/I. Jacquard-Poly/0. Normal/image/I_00_138.jpg",
+  "bb713bb2ce6a8ea759d77601eed3f16fd7ed7561d37478f9bafe2472956945c4"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/I. Jacquard-Poly/0. Normal/image/I_00_064.jpg",
+  "24f77cc07984ad5bc6b90a32b88344708cfc869b5e3bb5b491b1e01dd2178fe6"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/H. Nylon-Core/0. Normal/image/H_00_215.jpg",
+  "87cfcd82b5ea9eb470663776193028b1ca15eb12962f58da4e59f8ea1c97da9f"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/H. Nylon-Core/0. Normal/image/H_00_125.jpg",
+  "efaf645cea003e04a8014d18f8a78171d906e04a63c737b5c2bce74916bb1d04"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/G. Chiffon-Poly/0. Normal/image/G_00_131.jpg",
+  "f86ecdb0eb2637ac03b20d631426c3e3332c6b06e4da4ef2a8574bda56ddf5bf"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/H. Nylon-Core/0. Normal/image/H_00_095.jpg",
+  "8a8044365c57ada0d5efdb03d322858334d5c1eec8bfc8ab80c4442568df4777"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/A. Cotton-Poly/0. Normal/image/A_00_155.jpg",
+  "3c73146f00f972ac0d65429176432fc909a04881f868fa09785d9f811c153b70"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/B. Linen-Poly/0. Normal/image/B_00_181.jpg",
+  "c5b9fcf67cf4206880028ef1f3596f534203314e22596b12f4eb38828b7adcce"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/E. Polyester-Poly/0. Normal/image/E_00_018.jpg",
+  "21ef542d42d1a35efca407800e8f5151788053c28a8493634d3aa6a56e47ec37"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/K. Polyester (coated)-Core/0. Normal/image/K_00_054.jpg",
+  "d9bd7d3d1ce1bfe92d5811503364484377303055a63ad1faff0929ff53d2aa55"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/A. Cotton-Poly/0. Normal/image/A_00_096.jpg",
+  "480ca67821c2781d56a7bf12dd4fc872d3e6aec96d3c50cbc5169c5a4f88fff3"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/I. Jacquard-Poly/0. Normal/image/I_00_106.jpg",
+  "cd43f000d4b82183c70f148bbb1ada9baa49f1f2c4fbde4643a831d2ed678278"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/K. Polyester (coated)-Core/0. Normal/image/K_00_044.jpg",
+  "222d0b18595bef1e6c65cbb4aeafa6e93ba14f206ded826efa06e1cf47219f21"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/G. Chiffon-Poly/0. Normal/image/G_00_163.jpg",
+  "882851b09ae286ec8b6b0dd4930e0582e29dadb5a134cb9ce484eabb1ae6444c"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/G. Chiffon-Poly/0. Normal/image/G_00_098.jpg",
+  "dcd77c9c2ff4207c51756ad6b4c124c977124e70bd729698edc2f032d7294c68"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/E. Polyester-Poly/0. Normal/image/E_00_240.jpg",
+  "a6f85d8a7c1bc20d53c9a5d7d3eda5b18807338f01b20354b5eb445b5d41ebd2"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/G. Chiffon-Poly/0. Normal/image/G_00_096.jpg",
+  "e5f6c6af3bc0a2382365eeef4e6ad474ba5898d1617165479556eebc85626766"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/I. Jacquard-Poly/0. Normal/image/I_00_146.jpg",
+  "b1bd1594e4b971759b886de1e6eeb01bf0e01241dca9647612a358e6dce91235"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/K. Polyester (coated)-Core/0. Normal/image/K_00_091.jpg",
+  "f6dcc6681dec2e165c9ef2b328bfcf5da9dc43ea60cf83fc64c5afcd76ce87c2"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/G. Chiffon-Poly/0. Normal/image/G_00_119.jpg",
+  "48d8920d524cf6aa6b2d6a297ca3d1ce57481dec0266ee91892d5e1d8ed9b48b"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/F. Satin-Core/0. Normal/image/F_00_006.jpg",
+  "e3670f9a1d5c6fef12fc07e04b7dcc6949321d8e55c3c6abd0b61bd2b36488b0"
+ ],
+ [
+  "StitchingNet",
+  "0. Normal",
+  "dataset/E. Polyester-Poly/0. Normal/image/E_00_117.jpg",
+  "512e8076fd62a6320afb01e37705ac764c0e48537d33e7ba40abdf12a126b653"
+ ],
+ [
+  "StitchingNet",
+  "1. Skipped stitch",
+  "dataset/H. Nylon-Core/1. Skipped stitch/image/H_01_093.jpg",
+  "a26a06a0e4f8c0efaeab533fc8bf821dbfe25674119055d9721ef1a58f00a8af"
+ ],
+ [
+  "StitchingNet",
+  "1. Skipped stitch",
+  "dataset/D. Velveteen-Poly/1. Skipped stitch/image/D_01_055.jpg",
+  "e5fdb4607236a35064f70f1265956f8da5e55f96789cbcae44606fd588ca5af9"
+ ],
+ [
+  "StitchingNet",
+  "1. Skipped stitch",
+  "dataset/K. Polyester (coated)-Core/1. Skipped stitch/image/K_01_074.jpg",
+  "d15f4dbbecd47d2d1e46b974dde33a6de8cf2ac1671b6dc744ec608a3b9042e1"
+ ],
+ [
+  "StitchingNet",
+  "1. Skipped stitch",
+  "dataset/J. Oxford-Core/1. Skipped stitch/image/J_01_017.jpg",
+  "82f2e4f2fa122180b9f626a797c719828a859c510e4c1654dec70428c01358c6"
+ ],
+ [
+  "StitchingNet",
+  "1. Skipped stitch",
+  "dataset/D. Velveteen-Poly/1. Skipped stitch/image/D_01_061.jpg",
+  "8952a083c581bfc77ee64483e149cd57eb117247471b2d1270444867419efb1a"
+ ],
+ [
+  "StitchingNet",
+  "1. Skipped stitch",
+  "dataset/D. Velveteen-Poly/1. Skipped stitch/image/D_01_047.jpg",
+  "14dddf71f49a71ab2de19c6ec83699c0fa1c29fc9487e3e768338406e87241b4"
+ ],
+ [
+  "StitchingNet",
+  "1. Skipped stitch",
+  "dataset/J. Oxford-Core/1. Skipped stitch/image/J_01_049.jpg",
+  "6d448fdc417b994184dc4cb64702c7aabeb1247d41f508a636a5ebe056beb4de"
+ ],
+ [
+  "StitchingNet",
+  "1. Skipped stitch",
+  "dataset/C. Denim-Poly/1. Skipped stitch/image/C_01_007.jpg",
+  "aa242f604a3f7ba631db581cb10af4402be154475b7cda4cef095cffff2b980b"
+ ],
+ [
+  "StitchingNet",
+  "1. Skipped stitch",
+  "dataset/A. Cotton-Poly/1. Skipped stitch/image/A_01_060.jpg",
+  "003c2a06e38e7443734e562ea6434515666dd681ae72b6697fe5ee19008c1a2e"
+ ],
+ [
+  "StitchingNet",
+  "1. Skipped stitch",
+  "dataset/D. Velveteen-Poly/1. Skipped stitch/image/D_01_021.jpg",
+  "31c49c5ca9a31027560aedc204af964d8d8d9166b165609c764161453330148a"
+ ],
+ [
+  "StitchingNet",
+  "2. Broken stitch",
+  "dataset/G. Chiffon-Poly/2. Broken stitch/image/G_02_092.jpg",
+  "e2f2ece8391ef31aed873e1213803836b0e52ba85aaaa5dfe9353160643ae681"
+ ],
+ [
+  "StitchingNet",
+  "2. Broken stitch",
+  "dataset/D. Velveteen-Poly/2. Broken stitch/image/D_02_065.jpg",
+  "272c75ad130d0e7e612d256db8677956f22c4e94e2d175bb4e8a03639d235146"
+ ],
+ [
+  "StitchingNet",
+  "2. Broken stitch",
+  "dataset/J. Oxford-Core/2. Broken stitch/image/J_02_116.jpg",
+  "a0e03615c6db609e83ee8ce774e1c108a76eac610335599dbd1c04c5f59ac9a3"
+ ],
+ [
+  "StitchingNet",
+  "2. Broken stitch",
+  "dataset/H. Nylon-Core/2. Broken stitch/image/H_02_018.jpg",
+  "47ae555caa823bed25cae938bc39c53e937a45daefc70e9e7961926c5605e325"
+ ],
+ [
+  "StitchingNet",
+  "2. Broken stitch",
+  "dataset/G. Chiffon-Poly/2. Broken stitch/image/G_02_061.jpg",
+  "24dcfd15c6852e8a32b60b2117bb99b0e2a97c269b695a128a6b83108c50abed"
+ ],
+ [
+  "StitchingNet",
+  "2. Broken stitch",
+  "dataset/F. Satin-Core/2. Broken stitch/image/F_02_104.jpg",
+  "594efae5f6bec2f739f8aefd099e91627737fbc0e3101862eeda63205c71ad34"
+ ],
+ [
+  "StitchingNet",
+  "2. Broken stitch",
+  "dataset/J. Oxford-Core/2. Broken stitch/image/J_02_094.jpg",
+  "68b5d01276a798aae43385bc3ffecda04836a0aa289732c46e56ea1fbcc5910d"
+ ],
+ [
+  "StitchingNet",
+  "2. Broken stitch",
+  "dataset/C. Denim-Poly/2. Broken stitch/image/C_02_098.jpg",
+  "d4763eafaf82c0ec64c401178d46958b8373d98f8a26a4661e4b79ac93c89dcf"
+ ],
+ [
+  "StitchingNet",
+  "2. Broken stitch",
+  "dataset/J. Oxford-Core/2. Broken stitch/image/J_02_069.jpg",
+  "1c1085e8fc7529b500b6d12e37cd12a9153c09b0cb9e11fa0e19552bbe648a73"
+ ],
+ [
+  "StitchingNet",
+  "2. Broken stitch",
+  "dataset/A. Cotton-Poly/2. Broken stitch/image/A_02_012.jpg",
+  "63a0a5a1beb9bd3cc3fe2d1fbd8330ad087c0f78b591eca9ffad9a82c4da0474"
+ ],
+ [
+  "StitchingNet",
+  "4. Crooked seam",
+  "dataset/G. Chiffon-Poly/4. Crooked seam/image/G_04_043.jpg",
+  "3c38e323bb7904a671363c041a606afd5b8dbb8d05d271dd6a9b487f053c4eda"
+ ],
+ [
+  "StitchingNet",
+  "4. Crooked seam",
+  "dataset/J. Oxford-Core/4. Crooked seam/image/J_04_108.jpg",
+  "fb992f6995efecc2da46bc1ed7c788726310fa3b782f1d7e20f837df1858cb64"
+ ],
+ [
+  "StitchingNet",
+  "4. Crooked seam",
+  "dataset/J. Oxford-Core/4. Crooked seam/image/J_04_093.jpg",
+  "5b8daba776f87301390b46412684cda19b61f7eda4f0472369cf16244a9103ac"
+ ],
+ [
+  "StitchingNet",
+  "4. Crooked seam",
+  "dataset/B. Linen-Poly/4. Crooked seam/image/B_04_091.jpg",
+  "83cf5768a82d7e671130b01f7d97fb8c987ae95389b86199fda13b0f482e0bc3"
+ ],
+ [
+  "StitchingNet",
+  "4. Crooked seam",
+  "dataset/K. Polyester (coated)-Core/4. Crooked seam/image/K_04_076.jpg",
+  "74d361743c6f992fd3179592f33ea6bb88919b60889ae4b6abd1000cc6dc6298"
+ ],
+ [
+  "StitchingNet",
+  "4. Crooked seam",
+  "dataset/G. Chiffon-Poly/4. Crooked seam/image/G_04_055.jpg",
+  "12ee753ac742a8bb9a5f8857915ac890c07b1cf9c671a5ed8e7a8ab8baaa34c3"
+ ],
+ [
+  "StitchingNet",
+  "4. Crooked seam",
+  "dataset/C. Denim-Poly/4. Crooked seam/image/C_04_035.jpg",
+  "484e847c9bd75c267acb1d36af2989c9a52bf5651984d42284cbf221bf68fc28"
+ ],
+ [
+  "StitchingNet",
+  "4. Crooked seam",
+  "dataset/C. Denim-Poly/4. Crooked seam/image/C_04_039.jpg",
+  "e41ce424a93e2633153848584430a4d6df1fe7bba492cf214da834a6253e0cfc"
+ ],
+ [
+  "StitchingNet",
+  "4. Crooked seam",
+  "dataset/C. Denim-Poly/4. Crooked seam/image/C_04_099.jpg",
+  "761c82cff72926155d80970202ff561767aa295d3a07e794b3f0ef97ac721cac"
+ ],
+ [
+  "StitchingNet",
+  "4. Crooked seam",
+  "dataset/A. Cotton-Poly/4. Crooked seam/image/A_04_078.jpg",
+  "fdb8ea120633688829348d59b99e44f10ac96e7e18dbf71a384f4c611349df76"
+ ],
+ [
+  "StitchingNet",
+  "10. Overlapped stitch",
+  "dataset/B. Linen-Poly/10. Overlapped stitch/image/B_10_003.jpg",
+  "8cbc90dc73cc9f2bead7a7b136f7b50a87430bcdb4434b0f452159f5c320ec9e"
+ ],
+ [
+  "StitchingNet",
+  "10. Overlapped stitch",
+  "dataset/F. Satin-Core/10. Overlapped stitch/image/F_10_071.jpg",
+  "2455b544f1c9df7f7faf0cebc2a9eb718dc98b284e299b49d1cb7cfdb11a3f28"
+ ],
+ [
+  "StitchingNet",
+  "10. Overlapped stitch",
+  "dataset/J. Oxford-Core/10. Overlapped stitch/image/J_10_5.jpg",
+  "af30e73484db5f17ff1e634b612b40cad5bd65068b33f6de27d091f9a21ac762"
+ ],
+ [
+  "StitchingNet",
+  "10. Overlapped stitch",
+  "dataset/A. Cotton-Poly/10. Overlapped stitch/image/A_10_082.jpg",
+  "0b13684f22ddc64a018500aba944953eab9b34b165e8d66ac3db3fb209dc10e8"
+ ],
+ [
+  "StitchingNet",
+  "10. Overlapped stitch",
+  "dataset/A. Cotton-Poly/10. Overlapped stitch/image/A_10_118.jpg",
+  "8709b198eb9a448ff0c8cc0a79da8658cc814dd929311f6a2720dcc2da0c3044"
+ ],
+ [
+  "StitchingNet",
+  "10. Overlapped stitch",
+  "dataset/J. Oxford-Core/10. Overlapped stitch/image/J_10_20.jpg",
+  "bc6a90f99fe7d94f05428b056ec758f1d0c018d26ce6883524b3303ce32c21f0"
+ ],
+ [
+  "StitchingNet",
+  "10. Overlapped stitch",
+  "dataset/B. Linen-Poly/10. Overlapped stitch/image/B_10_024.jpg",
+  "156557430c993a524046d97f9709055cd79f91774b2a1f70f9d0139a1bac8827"
+ ],
+ [
+  "StitchingNet",
+  "10. Overlapped stitch",
+  "dataset/F. Satin-Core/10. Overlapped stitch/image/F_10_080.jpg",
+  "017bfa8199d5755119615b5d20c8c751fb4936e74a1bdd9b79cc9cd32dbac450"
+ ],
+ [
+  "StitchingNet",
+  "10. Overlapped stitch",
+  "dataset/J. Oxford-Core/10. Overlapped stitch/image/J_10_105.jpg",
+  "a3876eb1b075f28e8216f5664a2638faf61c77c337c467fb372c6305332c471c"
+ ],
+ [
+  "StitchingNet",
+  "10. Overlapped stitch",
+  "dataset/E. Polyester-Poly/10. Overlapped stitch/image/E_10_002.jpg",
+  "96d13b8d4edba313066b96267a7fafc13b1e5c1835dfbaa3708417ab60b2a9fd"
+ ]
+]

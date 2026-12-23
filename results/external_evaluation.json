@@ -1,0 +1,191 @@
+[
+  {
+    "detector": "yolo",
+    "source": "BDFD9",
+    "group": "hole",
+    "photos": 10,
+    "alerts": 7,
+    "localized": 1,
+    "typed_localized": 0
+  },
+  {
+    "detector": "yolo",
+    "source": "BDFD9",
+    "group": "visible_stain",
+    "photos": 34,
+    "alerts": 34,
+    "localized": 33,
+    "typed_localized": 33
+  },
+  {
+    "detector": "yolo",
+    "source": "StitchingNet",
+    "group": "0. Normal",
+    "photos": 40,
+    "alerts": 12,
+    "localized": null,
+    "typed_localized": null
+  },
+  {
+    "detector": "yolo",
+    "source": "StitchingNet",
+    "group": "sewing",
+    "photos": 40,
+    "alerts": 10,
+    "localized": null,
+    "typed_localized": null
+  },
+  {
+    "detector": "yolo",
+    "source": "ISL-Knit",
+    "group": "empty",
+    "photos": 20,
+    "alerts": 5,
+    "localized": null,
+    "typed_localized": null
+  },
+  {
+    "detector": "yolo",
+    "source": "ISL-Knit",
+    "group": "oil spot",
+    "photos": 10,
+    "alerts": 4,
+    "localized": null,
+    "typed_localized": null
+  },
+  {
+    "detector": "yolo",
+    "source": "ISL-Knit",
+    "group": "hole",
+    "photos": 10,
+    "alerts": 3,
+    "localized": null,
+    "typed_localized": null
+  },
+  {
+    "detector": "faster",
+    "source": "BDFD9",
+    "group": "hole",
+    "photos": 10,
+    "alerts": 10,
+    "localized": 8,
+    "typed_localized": 7
+  },
+  {
+    "detector": "faster",
+    "source": "BDFD9",
+    "group": "visible_stain",
+    "photos": 34,
+    "alerts": 34,
+    "localized": 33,
+    "typed_localized": 33
+  },
+  {
+    "detector": "faster",
+    "source": "StitchingNet",
+    "group": "0. Normal",
+    "photos": 40,
+    "alerts": 2,
+    "localized": null,
+    "typed_localized": null
+  },
+  {
+    "detector": "faster",
+    "source": "StitchingNet",
+    "group": "sewing",
+    "photos": 40,
+    "alerts": 1,
+    "localized": null,
+    "typed_localized": null
+  },
+  {
+    "detector": "faster",
+    "source": "ISL-Knit",
+    "group": "empty",
+    "photos": 20,
+    "alerts": 6,
+    "localized": null,
+    "typed_localized": null
+  },
+  {
+    "detector": "faster",
+    "source": "ISL-Knit",
+    "group": "oil spot",
+    "photos": 10,
+    "alerts": 7,
+    "localized": null,
+    "typed_localized": null
+  },
+  {
+    "detector": "faster",
+    "source": "ISL-Knit",
+    "group": "hole",
+    "photos": 10,
+    "alerts": 3,
+    "localized": null,
+    "typed_localized": null
+  },
+  {
+    "detector": "rf",
+    "source": "BDFD9",
+    "group": "hole",
+    "photos": 10,
+    "alerts": 10,
+    "localized": 6,
+    "typed_localized": 0
+  },
+  {
+    "detector": "rf",
+    "source": "BDFD9",
+    "group": "visible_stain",
+    "photos": 34,
+    "alerts": 34,
+    "localized": 33,
+    "typed_localized": 33
+  },
+  {
+    "detector": "rf",
+    "source": "StitchingNet",
+    "group": "0. Normal",
+    "photos": 40,
+    "alerts": 5,
+    "localized": null,
+    "typed_localized": null
+  },
+  {
+    "detector": "rf",
+    "source": "StitchingNet",
+    "group": "sewing",
+    "photos": 40,
+    "alerts": 12,
+    "localized": null,
+    "typed_localized": null
+  },
+  {
+    "detector": "rf",
+    "source": "ISL-Knit",
+    "group": "empty",
+    "photos": 20,
+    "alerts": 9,
+    "localized": null,
+    "typed_localized": null
+  },
+  {
+    "detector": "rf",
+    "source": "ISL-Knit",
+    "group": "oil spot",
+    "photos": 10,
+    "alerts": 8,
+    "localized": null,
+    "typed_localized": null
+  },
+  {
+    "detector": "rf",
+    "source": "ISL-Knit",
+    "group": "hole",
+    "photos": 10,
+    "alerts": 7,
+    "localized": null,
+    "typed_localized": null
+  }
+]

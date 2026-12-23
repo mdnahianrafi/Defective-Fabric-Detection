@@ -1,0 +1,47 @@
+{
+  "config": {
+    "run": {
+      "id": "yolo26n_ffull_s20261213",
+      "model": "yolo26n",
+      "fold": "full",
+      "seed": 20261213
+    },
+    "data": "734d6567c513fed3f6c34f2c7bedc7183e96b9893ff03f6da1b593d82cfdc3e3",
+    "weights": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+    "settings": {
+      "epochs": 50,
+      "patience": 0,
+      "imgsz": 640,
+      "batch": 4,
+      "workers": 0,
+      "seed": 20261213,
+      "deterministic": true,
+      "optimizer": "AdamW",
+      "lr0": 0.001,
+      "weight_decay": 0.0005,
+      "warmup_epochs": 0,
+      "amp": false,
+      "cache": false,
+      "save": true,
+      "val": false,
+      "plots": false,
+      "rect": false,
+      "mosaic": 0,
+      "mixup": 0,
+      "copy_paste": 0,
+      "fliplr": 0,
+      "flipud": 0,
+      "scale": 0,
+      "translate": 0,
+      "hsv_h": 0,
+      "hsv_s": 0,
+      "hsv_v": 0
+    },
+    "ultralytics": "8.4.236"
+  },
+  "epoch": 50,
+  "hashes": {
+    ".pt": "14688db9cb1944b2804a65e2c66b1e9b57e128b594c1a6f958f63e53c29b56b8",
+    ".csv": "4e356f5bb9c17c3ec3e39ae9345222fff6291ed27310716c5928348fe7adb0aa"
+  }
+}

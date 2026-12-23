@@ -1,0 +1,212 @@
+{
+  "baseline": {
+    "confidence": 0.25,
+    "iou": 0.5,
+    "images": 39,
+    "TP": 26,
+    "TN": 5,
+    "FP": 1,
+    "FN": 7,
+    "accuracy": 0.7948717948717948,
+    "balanced_accuracy": 0.8106060606060606,
+    "defect_recall": 0.7878787878787878,
+    "specificity": 0.8333333333333334,
+    "image_f1": 0.8666666666666667,
+    "false_alarm_rate": 0.16666666666666666,
+    "image_precision": 0.9629629629629629,
+    "exact_type_set_on_positive_photos": 0.7878787878787878,
+    "actual_boxes": 76,
+    "predicted_boxes": 49,
+    "matched_boxes": 39,
+    "correctly_typed": 39,
+    "localization_recall": 0.5131578947368421,
+    "localization_precision": 0.7959183673469388,
+    "type_accuracy_given_match": 1.0,
+    "typed_recall": 0.5131578947368421,
+    "typed_precision": 0.7959183673469388,
+    "by_type": {
+      "broken_button": {
+        "actual": 0,
+        "predicted": 0,
+        "localized": 0,
+        "correct": 0,
+        "typed_recall": null,
+        "type_accuracy_given_match": null,
+        "typed_precision": null
+      },
+      "hole": {
+        "actual": 0,
+        "predicted": 0,
+        "localized": 0,
+        "correct": 0,
+        "typed_recall": null,
+        "type_accuracy_given_match": null,
+        "typed_precision": null
+      },
+      "sewing_error": {
+        "actual": 0,
+        "predicted": 0,
+        "localized": 0,
+        "correct": 0,
+        "typed_recall": null,
+        "type_accuracy_given_match": null,
+        "typed_precision": null
+      },
+      "visible_stain": {
+        "actual": 76,
+        "predicted": 49,
+        "localized": 39,
+        "correct": 39,
+        "typed_recall": 0.5131578947368421,
+        "type_accuracy_given_match": 1.0,
+        "typed_precision": 0.7959183673469388
+      },
+      "button_hike": {
+        "actual": 0,
+        "predicted": 0,
+        "localized": 0,
+        "correct": 0,
+        "typed_recall": null,
+        "type_accuracy_given_match": null,
+        "typed_precision": null
+      },
+      "color_defect": {
+        "actual": 0,
+        "predicted": 0,
+        "localized": 0,
+        "correct": 0,
+        "typed_recall": null,
+        "type_accuracy_given_match": null,
+        "typed_precision": null
+      },
+      "foreign_yarn": {
+        "actual": 0,
+        "predicted": 0,
+        "localized": 0,
+        "correct": 0,
+        "typed_recall": null,
+        "type_accuracy_given_match": null,
+        "typed_precision": null
+      },
+      "tear": {
+        "actual": 0,
+        "predicted": 0,
+        "localized": 0,
+        "correct": 0,
+        "typed_recall": null,
+        "type_accuracy_given_match": null,
+        "typed_precision": null
+      }
+    },
+    "confusion": {
+      "unmatched -> visible_stain": 10,
+      "visible_stain -> missed": 37,
+      "visible_stain -> visible_stain": 39
+    }
+  },
+  "tiled": {
+    "confidence": 0.25,
+    "iou": 0.5,
+    "images": 39,
+    "TP": 26,
+    "TN": 4,
+    "FP": 2,
+    "FN": 7,
+    "accuracy": 0.7692307692307693,
+    "balanced_accuracy": 0.7272727272727273,
+    "defect_recall": 0.7878787878787878,
+    "specificity": 0.6666666666666666,
+    "image_f1": 0.8524590163934426,
+    "false_alarm_rate": 0.3333333333333333,
+    "image_precision": 0.9285714285714286,
+    "exact_type_set_on_positive_photos": 0.7878787878787878,
+    "actual_boxes": 76,
+    "predicted_boxes": 76,
+    "matched_boxes": 38,
+    "correctly_typed": 38,
+    "localization_recall": 0.5,
+    "localization_precision": 0.5,
+    "type_accuracy_given_match": 1.0,
+    "typed_recall": 0.5,
+    "typed_precision": 0.5,
+    "by_type": {
+      "broken_button": {
+        "actual": 0,
+        "predicted": 0,
+        "localized": 0,
+        "correct": 0,
+        "typed_recall": null,
+        "type_accuracy_given_match": null,
+        "typed_precision": null
+      },
+      "hole": {
+        "actual": 0,
+        "predicted": 0,
+        "localized": 0,
+        "correct": 0,
+        "typed_recall": null,
+        "type_accuracy_given_match": null,
+        "typed_precision": null
+      },
+      "sewing_error": {
+        "actual": 0,
+        "predicted": 0,
+        "localized": 0,
+        "correct": 0,
+        "typed_recall": null,
+        "type_accuracy_given_match": null,
+        "typed_precision": null
+      },
+      "visible_stain": {
+        "actual": 76,
+        "predicted": 76,
+        "localized": 38,
+        "correct": 38,
+        "typed_recall": 0.5,
+        "type_accuracy_given_match": 1.0,
+        "typed_precision": 0.5
+      },
+      "button_hike": {
+        "actual": 0,
+        "predicted": 0,
+        "localized": 0,
+        "correct": 0,
+        "typed_recall": null,
+        "type_accuracy_given_match": null,
+        "typed_precision": null
+      },
+      "color_defect": {
+        "actual": 0,
+        "predicted": 0,
+        "localized": 0,
+        "correct": 0,
+        "typed_recall": null,
+        "type_accuracy_given_match": null,
+        "typed_precision": null
+      },
+      "foreign_yarn": {
+        "actual": 0,
+        "predicted": 0,
+        "localized": 0,
+        "correct": 0,
+        "typed_recall": null,
+        "type_accuracy_given_match": null,
+        "typed_precision": null
+      },
+      "tear": {
+        "actual": 0,
+        "predicted": 0,
+        "localized": 0,
+        "correct": 0,
+        "typed_recall": null,
+        "type_accuracy_given_match": null,
+        "typed_precision": null
+      }
+    },
+    "confusion": {
+      "unmatched -> visible_stain": 38,
+      "visible_stain -> missed": 38,
+      "visible_stain -> visible_stain": 38
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"run": "YOLO26n_20261213_baseline", "hashes": {"last.pt": "8d1776c398f2e1e6efd8f15b0604ec31074de6071d24d8203deebea1d4fabf3e", "predictions.json": "fc45eb19e16d86fe1b82f1e57da017366bc27510f083345deeef7c6957c35925", "metrics.json": "ee0b10372fcd8a45ad3b1ad5f562abda36256c4905b89e007dcbe9dc8b6d4c53"}, "inputs": "b6b258a27463536ab7178b2c066cfe80a46c9b6ddfe9b71ccd063069926990cb"}
