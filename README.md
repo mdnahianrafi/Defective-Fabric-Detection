@@ -1,17 +1,29 @@
-# Fabric defect detection research companion
+# Fabric Defect Detection Using Deep Learning
 
-This repository package accompanies *Fabric Defect Detection Using Deep Learning: YOLO26n, Faster R-CNN, and RF-DETR Nano*, by Md Nahian Rafi, Md Rafiul Awal, Borhanuddin Fahad and Pobon Shaha. It is organized for review and upload to a GitHub repository.
+This repository package accompanies *Fabric Defect Detection Using Deep Learning: YOLO26n, Faster R-CNN, and RF-DETR Nano*, by Md Nahian Rafi, Md Rafiul Awal, Borhanuddin Fahad and Pobon Shaha. This repository contains the training notebooks, analysis scripts, experimental evidence and inspection prototype.
+
+## Model training notebooks
+
+| Model | Google Colab notebook |
+|---|---|
+| YOLO26n | [YOLO26n.ipynb](notebooks/YOLO26n.ipynb) |
+| Faster R-CNN | [FasterRCNN.ipynb](notebooks/FasterRCNN.ipynb) |
+| RF-DETR Nano | [RF_DETR_Nano.ipynb](notebooks/RF_DETR_Nano.ipynb) |
+
+These notebooks contain the baseline and diverse training workflows. Training is disabled by default. The original data archive and GPU runtime are required to reproduce training.
 
 ## Reproduce the paper outputs
 
 From the repository root, install the analysis-only dependencies, then run the CPU-only checks.
 
-    python -m pip install -r requirements-analysis.txt
-    python analysis/replay_history.py
-    python analysis/replay.py
-    python analysis/sensitivity.py
-    python analysis/make_figures.py --output figures
-    python analysis/make_confusion.py figures
+```bash
+python -m pip install -r requirements-analysis.txt
+python analysis/replay_history.py
+python analysis/replay.py
+python analysis/sensitivity.py
+python analysis/make_figures.py --output figures
+python analysis/make_confusion.py figures
+```
 
 The first replay checks the provenance totals and core A/B pilot counts. The second recomputes the complete Study 3 results for all ten fits from saved predictions. The figure script generates matching PDF and 450 dpi TIFF files. Raw photos, original checkpoint binaries and GPU dependencies are unnecessary for these commands.
 
@@ -70,9 +82,11 @@ The sensitivity script reproduces evidence/study3/sensitivity.csv from archived 
 
 Run these commands from the repository root to rebuild S6 and S7 from saved outputs. They need only Python and do not load the models.
 
-    python analysis/select_external.py
-    python analysis/alarm_counts.py
-    python analysis/region_check.py
+```bash
+python analysis/select_external.py
+python analysis/alarm_counts.py
+python analysis/region_check.py
+```
 
 S6 checks the 800 original image decisions across ten runs at 0.25 and adds 492 external decisions from the three baseline checkpoints. Keep calibration, evaluation and clean textures separate. S7 summarizes the external photographs by collection. For BDFD9, a localized photograph has at least one predicted box with IoU at least 0.50 against its sole annotation. A typed match also requires the corresponding class. Oil spots map to visible stain. No verified clean controls accompany these BDFD9 cases. The other two archives are scored for any alert only. Empty labels indicate no recorded defect.
 
@@ -80,17 +94,16 @@ The two selection files in evidence/external contain ordered lists of source, la
 
 Optional CPU inference requires the demo environment and original baseline weights described in demo/README.md. In a fresh copy, first move the six existing JSONL prediction files out of evidence/external to retain them for comparison. The runner resumes existing files. Place StitchingNet-Seg.zip under ARCHIVES/public_staging and extract ISL-Knit under KNIT so that KNIT/Full/test/images exists. Substitute the actual paths in these commands.
 
-    python analysis/external_check.py ARCHIVES BDFD9_v3.zip
-    python analysis/external_check.py KNIT
-    python analysis/select_external.py
-    python analysis/alarm_counts.py
-    python analysis/region_check.py BDFD9_v3.zip
+```bash
+python analysis/external_check.py ARCHIVES BDFD9_v3.zip
+python analysis/external_check.py KNIT
+python analysis/select_external.py
+python analysis/alarm_counts.py
+python analysis/region_check.py BDFD9_v3.zip
+```
 
 The last command also reconstructs the normalized BDFD9 reference boxes from publisher labels. The JSONL files retain detections at or above 0.25 in normalized left, top, right, bottom coordinates. They cannot reproduce a lower cutoff or a full score curve.
 
 ## Main results in JSON
 
 Start with [results/model_comparison.json](results/model_comparison.json). Run python analysis/export_results.py to regenerate all five files from the archived CSVs without training. See [results/README.md](results/README.md) for the scope of each file.
-
-#   D e f e c t i v e - F a b r i c - D e t e c t i o n  
- 
