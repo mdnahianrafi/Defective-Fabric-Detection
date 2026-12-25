@@ -19,8 +19,12 @@ h2 { margin-bottom:12px; font-size:22px; letter-spacing:-.025em; }
 h3 { font-size:16px; margin-bottom:6px; }
 fieldset { border:0; padding:0; margin:0 0 18px; }
 legend,label.field { font-weight:650; display:block; margin-bottom:6px; }
-.model { display:flex; gap:9px; align-items:center; padding:9px 10px; border:1px solid var(--line); border-radius:6px; margin-top:6px; cursor:pointer; }
-.model:has(input:checked) { background:#e4f2e9; border-color:#588572; }
+.config {padding:12px;background:#edf6f1;line-height:1.6;color:#174d40}
+.config input[type=range] {width:100%;accent-color:#216351}
+.steps {display:flex;gap:1em;padding:0;list-style:none;font-size:14px;color:#536660}
+.steps li {flex:1;border-top:3px solid #d9e3df;padding:8px 0}
+.steps [aria-current] {border-color:#216351;color:#164c40;font-weight:bold}
+
 input { accent-color:var(--accent); }
 input[type=file],input[type=number] { max-width:100%; }
 input[type=number] { width:100%; padding:8px 10px; border-radius:6px; border:1px solid #9aac9e; font:inherit; }
@@ -44,7 +48,8 @@ button:disabled { opacity:.6; cursor:wait; }
 #verdict[data-kind=defect] { color:#853712; background:#fff1e4; border-color:#eacbb7; }
 #verdict[data-kind=clear] { color:#394d55; background:#edf2f4; border-color:#ccd9df; }
 #rows { margin:10px 0 0; padding:0; list-style:none; }
-#rows li { display:flex; justify-content:space-between; align-items:center; gap:12px; border-top:1px solid var(--line); padding:8px 4px; }
+#rows button {color:var(--ink);background:white;margin:0;font-weight:400;text-align:left;display:flex; justify-content:space-between; align-items:center; gap:12px; border-top:1px solid var(--line); padding:8px 4px; }
+#rows button:hover, #rows button[aria-pressed="true"] {background:#e4f2e9}
 #rows strong { font-size:14px; text-align:right; }
 .marker { display:inline-grid; place-items:center; min-width:26px; font-size:12px; font-weight:700; border-radius:4px; color:#fff; margin-right:8px; padding:1px 4px; }
 footer { margin-top:14px; font-size:14px; }
@@ -54,22 +59,27 @@ footer { margin-top:14px; font-size:14px; }
 <body>
 <header>
   <h1>Fabric inspection</h1>
-  <p>Upload a fabric photo and compare predictions from the three study detectors.</p>
+  <p>Upload a photo to locate possible defects with RF-DETR Nano.</p>
 </header>
 <main>
+<ol class="steps" aria-label="Inspection progress">
+  <li aria-current="step">1. Upload photo</li>
+  <li>2. Inspect photo</li>
+  <li>3. Review results</li>
+</ol>
 <div class="layout">
   <section class="card" aria-labelledby="setup">
-    <h2 id="setup">Inspection settings</h2>
+    <h2 id="setup">Upload photo</h2>
     <form id="inspection">
       <label class="field" for="photo">Fabric photograph</label>
       <input id="photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" required>
       <small>JPG, PNG or WebP, up to 12 MB</small>
-      <fieldset>
-        <legend>Detector</legend>
-        <label class="model"><input name="model" value="yolo" type="radio" checked> YOLO26n</label>
-        <label class="model"><input name="model" value="faster" type="radio"> Faster R-CNN</label>
-        <label class="model"><input name="model" value="rf" type="radio"> RF-DETR Nano</label>
-      </fieldset>
+      <div class="config">
+        <b>RF-DETR Nano</b>
+        <label class="field" for="cutoff">Minimum confidence <span id="cutoffValue">25%</span></label>
+        <input id="cutoff" type="range" min="1" max="100" value="25" step="1" aria-valuetext="25%">
+        <small>Click Inspect photo to apply this cutoff.</small>
+      </div>
       <button id="submit" type="submit">Inspect photo</button>
     </form>
   </section>
@@ -92,10 +102,17 @@ footer { margin-top:14px; font-size:14px; }
     <ul id="rows" aria-label="Detected regions"></ul>
   </section>
 </div>
-<footer class="subtle">The demo uses the study’s baseline models and fixed 25% confidence cutoff.</footer>
+<footer class="subtle">Photos are processed locally. Review the fabric even if no defect is flagged.</footer>
 </main>
 <script>
 const form = document.querySelector('#inspection');
+const cutoff = document.querySelector('#cutoff');
+const cutoffValue = document.querySelector('#cutoffValue');
+cutoff.addEventListener('input', () => {
+  const value = cutoff.value + '%';
+  cutoffValue.textContent = value;
+  cutoff.setAttribute('aria-valuetext', value);
+});
 const photo = document.querySelector('#photo');
 const status = document.querySelector('#status');
 const verdict = document.querySelector('#verdict');
@@ -125,7 +142,15 @@ function say(text, kind = '', detail = '') {
   verdictDetail.hidden = !detail;
 }
 
+function setStep(index) {
+  document.querySelectorAll('.steps li').forEach((step, i) => {
+    if (i === index) step.setAttribute('aria-current', 'step');
+    else step.removeAttribute('aria-current');
+  });
+}
+
 function clearResult() {
+  setStep(photo.files.length ? 1 : 0);
   rows.replaceChildren();
   overlay.replaceChildren();
   details.textContent = '';
@@ -146,7 +171,7 @@ photo.addEventListener('change', () => {
     preview.removeAttribute('src');
   }
   button.disabled = false;
-  say(file ? 'Photo ready. Choose a detector and select Inspect photo.' : 'Ready for a photo.');
+  say(file ? 'Photo ready. Select Inspect photo.' : 'Ready for a photo.');
 });
 
 function formatPercent(score) {
@@ -158,7 +183,7 @@ function render(data) {
   preview.src = 'data:image/jpeg;base64,' + data.image;
   stage.hidden = false;
   empty.hidden = true;
-  details.textContent = data.model;
+  details.textContent = data.model + " | " + Math.round(data.threshold * 100) + "% cutoff";
   overlay.setAttribute('viewBox', '0 0 ' + data.width + ' ' + data.height);
   const count = data.detections.length;
   if (count) {
@@ -166,21 +191,24 @@ function render(data) {
   } else {
     say('No defect flagged', 'clear', 'No predicted box reached the ' + formatPercent(data.threshold) + ' cutoff. Inspect the fabric if a defect is visible.');
   }
+  if (count > 1) verdictDetail.textContent += ' Select a result to highlight its box. Select it again to show all boxes.';
   data.detections.forEach((item, index) => {
     const [x, y, x2, y2] = item.box.map((v, i) => v * (i % 2 ? data.height : data.width));
     const color = colors[index % colors.length];
+    const group = svgNode('g', {});
+    overlay.append(group);
     for (const [stroke, width] of [['#fff', 4], [color, 2]]) {
-      overlay.append(svgNode('rect', {x, y, width: x2 - x, height: y2 - y,
+      group.append(svgNode('rect', {x, y, width: x2 - x, height: y2 - y,
         stroke, 'stroke-width': width, 'vector-effect': 'non-scaling-stroke', fill: 'none'}));
     }
     const scale = Math.max(data.width, data.height) / 700;
     const badgeY = Math.max(0, y - 20 * scale);
-    overlay.append(svgNode('rect', {x, y:badgeY, width:30 * scale,
+    group.append(svgNode('rect', {x, y:badgeY, width:30 * scale,
       height:20 * scale, rx:3 * scale, fill:color}));
     const tag = svgNode('text', {x:x + 15 * scale, y:badgeY + 14 * scale,
       'font-size':13 * scale, 'text-anchor':'middle', fill:'#fff'});
     tag.textContent = index + 1;
-    overlay.append(tag);
+    group.append(tag);
     const li = document.createElement('li');
     const description = document.createElement('span');
     const marker = document.createElement('span');
@@ -190,7 +218,20 @@ function render(data) {
     description.append(marker, document.createTextNode(item.label));
     const score = document.createElement('strong');
     score.textContent = 'Confidence ' + formatPercent(item.score);
-    li.append(description, score);
+    const choice = document.createElement('button');
+    choice.type = 'button';
+    choice.setAttribute('aria-pressed', 'false');
+    choice.append(description, score);
+    choice.addEventListener('click', () => {
+      const highlight = choice.getAttribute('aria-pressed') !== 'true';
+      for (const other of rows.querySelectorAll('button')) {
+        other.setAttribute('aria-pressed', String(highlight && other === choice));
+      }
+      for (const layer of overlay.children) {
+        layer.style.opacity = highlight && layer !== group ? '0.12' : '1';
+      }
+    });
+    li.append(choice);
     rows.append(li);
   });
 }
@@ -202,15 +243,17 @@ form.addEventListener('submit', async event => {
   pending = new AbortController();
   clearResult();
   button.disabled = true;
-  say('Running the selected detector…');
+  say('Inspecting with RF-DETR Nano…');
   try {
     const fields = new FormData(form);
+    fields.set("threshold", String(Number(cutoff.value) / 100));
     const result = await fetch('/inspect', { method:'POST', body:fields,
       signal:pending.signal, headers:{'X-Fabric-Demo':'1'} });
     const data = await result.json();
     if (thisRequest !== requestNumber) return;
     if (!result.ok) throw new Error(data.error);
     render(data);
+    setStep(2);
   } catch (error) {
     if (thisRequest === requestNumber) say(error.message || 'Inspection failed.', 'error');
   } finally {
@@ -218,10 +261,6 @@ form.addEventListener('submit', async event => {
   }
 });
 
-form.addEventListener('change', event => {
-  if (!photo.files.length || event.target.name !== 'model') return;
-  if (form.reportValidity()) form.requestSubmit();
-});
 </script>
 </body>
 </html>

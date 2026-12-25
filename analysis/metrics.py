@@ -74,14 +74,14 @@ def score(rows,pred,t):
                 stain_localized=rate(sum(p['stain_matches']>0 for p in photos),d),
                 localization_boxes=box(found,count),stain_boxes=box(typed,typed_n),photos=photos)
 
-def supplement(rows,pred):
+def class_ap(rows,pred,category):
     # Equal scores use manifest order, then native detection order.
     total=sum(len(r['boxes']) for r in rows)
     aps=[]
     for i in range(50,96,5):
         ranked=[]
         for r in rows:
-            boxes=[b for b in pred[r['case']] if b['label']=='visible_stain']
+            boxes=[b for b in pred[r['case']] if b['label']==category]
             ranked.extend(zip([b['score'] for b in boxes],hits(r,boxes,i/100)))
         tp=0
         pr=[]
@@ -91,7 +91,11 @@ def supplement(rows,pred):
         if i==50:
             curve=pr
         aps.append(sum(max((p for _,r,p in pr if r>=j/100),default=0) for j in range(101))/101)
-    return dict(stain_AP50=aps[0],stain_AP50_95=sum(aps)/10,PR50_score_recall_precision=curve)
+    return aps[0],sum(aps)/10,curve
+
+def supplement(rows,pred):
+    ap50,mean,curve=class_ap(rows,pred,'visible_stain')
+    return dict(stain_AP50=ap50,stain_AP50_95=mean,PR50_score_recall_precision=curve)
 
 def evaluate(rows,pred,names):
     validate(rows,pred,names)

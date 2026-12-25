@@ -33,7 +33,7 @@ The first replay checks the provenance totals and core A/B pilot counts. The sec
 |---|---|
 | analysis/ | Scoring, archived-output verification, figure generation and current Study 3 model adapters |
 | [analysis/make_figures.py](analysis/make_figures.py#L55-L96) | Matplotlib source for Figure 2, the detector architecture and shared prediction workflow. Run the figure command above to generate Fig2.pdf, Fig2.png and Fig2.tif. |
-| [demo/](demo/README.md) | Local HTML inspection page backed by the three verified baseline checkpoints. |
+| [demo/](demo/README.md) | Local HTML inspection page using RF-DETR Nano with an adjustable cutoff starting at 25%. |
 | notebooks/ | Current Colab workflow for the three completed Study 3 detector implementations. Training switches default to off. |
 | evidence/study3/ | Ten saved prediction and metric pairs, references, training metadata, run receipts, exact intervals, photo outcomes and final checkpoint digests |
 | evidence/pilots/ | A/B numerical predictions, references and run records |
@@ -64,8 +64,9 @@ Figure 1 is drawn entirely in Matplotlib using text, patches and arrows (vector 
 | 4. Confusion matrices | Confusion.pdf | make_confusion.py |
 | 5. Threshold sensitivity | Fig4.pdf | make_figures.py |
 | 6. Annotated examples | Fig5.pdf | make_detection_panel.py, make_training_examples.py, combine_fig5.py |
-| 7. Web workflow | Fig6.pdf | make_web_panels.py |
-| 8. Browser examples | Fig7.pdf | make_web_panels.py |
+| 7. External results | external_sources.pdf | plot_external.py |
+| 8. Web workflow | Fig6.pdf | make_web_workflow.py |
+| 9. Browser examples | Fig7.pdf | make_web_panels.py |
 
 ## Photograph reuse and additional inputs
 
@@ -74,7 +75,7 @@ Figure 6A contains three Pathirana photographs. Confirm redistribution rights an
 Figure 6B includes three Islam training photos showing a hole, a tear and a broken button. Check reuse rights before publishing these as well. Reproduce with Python 3.11+ using python analysis/make_training_examples.py inputs-study3-597.zip results-001.zip supporting from the GitHub project root, substituting the paths to the original input and Drive ZIP containing the baseline Faster R-CNN last.pt. This runs CPU inference only. The supplemental JSON records package versions, references, predictions and the checkpoint digest.
 
 Combine the two parts with PyMuPDF and Pillow using python analysis/combine_fig5.py panel_a/Fig5.pdf supporting/S1_Fig.pdf figures. The original training panel filename is retained for reproducibility.
-Use analysis/make_web_panels.py with SCREEN_DIR set to the original author screenshots to reproduce Figures 7 and 8. Requires matplotlib, Pillow and PyMuPDF. Screenshots are excluded from the code package pending reuse clearance.
+Run python analysis/make_web_workflow.py inputs-study3-597.zip figures with the private input bundle and prepared RF-DETR Nano weights for Figure 8. Place the browser captures web-upload.png and web-result.png from the Overleaf figures folder in the output figures folder before running. Use analysis/make_web_panels.py with SCREEN_DIR set to the original author screenshots for Figure 9. Requires matplotlib, Pillow and PyMuPDF. Screenshots are excluded from the code package pending reuse clearance.
 
 The sensitivity script reproduces evidence/study3/sensitivity.csv from archived photo scores. The paired bootstrap draws the same photographs for all six runs. The alternative calibration rule is exploratory.
 
@@ -102,8 +103,29 @@ python analysis/alarm_counts.py
 python analysis/region_check.py BDFD9_v3.zip
 ```
 
-The last command also reconstructs the normalized BDFD9 reference boxes from publisher labels. The JSONL files retain detections at or above 0.25 in normalized left, top, right, bottom coordinates. They cannot reproduce a lower cutoff or a full score curve.
+The last command also reconstructs the normalized BDFD9 reference boxes from publisher labels. The six original local_* and knit_* JSONL files retain detections at or above 0.25 in normalized left, top, right, bottom coordinates. They cannot reproduce a lower cutoff or a full score curve.
 
 ## Main results in JSON
 
 Start with [results/model_comparison.json](results/model_comparison.json). Run python analysis/export_results.py to regenerate all five files from the archived CSVs without training. See [results/README.md](results/README.md) for the scope of each file.
+
+
+## Paired external evaluation
+
+Run the following from the repository root with the analysis dependencies. No checkpoints are needed for this replay.
+
+~~~bash
+python analysis/select_external.py
+python analysis/compare_external.py
+python analysis/plot_external.py
+~~~
+
+The comparison checks the training union and partition separation, verifies the file order and checkpoint digests against the receipts, and compares baseline detections at 0.25 with the original exports. It writes evidence/external/paired_metrics.csv (S8), results/paired_external.json and six Matplotlib figures under results/plots. Figure 7 in the paper uses external_sources.pdf. The other plots show confusion matrices, ROC curves (dots at 0.25), classification metrics, class-specific AP and sensitivity to sample composition.
+
+To repeat CPU inference with the demo dependencies and authorized original files, use a fresh output location by moving only the six run-named *_20261213_*.jsonl files out of evidence/external in a working copy. The runner verifies and resumes existing rows. Keep the original local_* and knit_* files for the cross-check. Place each checkpoint in WEIGHTS/<run_id>/ using last.pt for YOLO26n and Faster R-CNN or last.ckpt for RF-DETR Nano. KNIT must contain Full/test/images. Run the following and then repeat the replay above.
+
+~~~bash
+python analysis/paired_external.py BDFD9_v3.zip StitchingNet-Seg.zip KNIT WEIGHTS
+~~~
+
+Each row stores a photograph digest and up to 100 scored boxes in normalized corner coordinates at a 0.001 export floor. The study decision threshold remains 0.25. The diverse comparison was added after inspecting baseline results. Training and calibration used none of these 164 files. Exact file checks cannot confirm distinct physical specimens.

@@ -1,4 +1,4 @@
-"""Local inspection demo for the three shared-seed Study 3 checkpoints."""
+"""Local inspection demo for the RF-DETR Nano baseline."""
 import argparse
 import base64
 import hashlib
@@ -160,15 +160,15 @@ def too_large(_):
 def inspect_upload():
     if request.headers.get("X-Fabric-Demo") != "1":
         abort(403)
-    key = request.form.get("model")
-    if key not in MODELS:
-        return jsonify(error="Choose one of the three study detectors."), 400
+    key, cutoff = "rf", 0.25
+    if request.form.get("model", key) != key:
+        return jsonify(error="This page uses RF-DETR Nano."), 400
     try:
-        cutoff = float(request.form.get("threshold", ".25"))
-        if not .001 <= cutoff <= 1:
+        cutoff = float(request.form.get("threshold", cutoff))
+        if not 0.01 <= cutoff <= 1.0:
             raise ValueError
     except ValueError:
-        return jsonify(error="Use a confidence cutoff from 0.001 to 1."), 400
+        return jsonify(error="Choose a confidence cutoff from 1% to 100%."), 400
     upload = request.files.get("photo")
     if upload is None:
         return jsonify(error="Select a fabric photograph."), 400
