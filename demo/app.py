@@ -115,6 +115,13 @@ def load_detector(key):
     def run(canvas):
         return list(predict(canvas))
 
+    def parameter_count():
+        network = model
+        while not isinstance(network, torch.nn.Module):
+            network = network.model
+        return sum(parameter.numel() for parameter in network.parameters())
+
+    run.parameter_count = parameter_count
     return run
 
 

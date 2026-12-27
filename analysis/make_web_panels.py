@@ -30,17 +30,15 @@ def save(n):
     doc.save(out/f"Fig{n}.pdf",deflate=True)
     Image.open(buf).convert("RGB").save(out/f"Fig{n}.tif",compression="tiff_lzw",dpi=(450,450))
     plt.close(fig)
-fig=plt.figure(figsize=(7,5.55))
+fig=plt.figure(figsize=(7,6.5))
 for j,(key,area,title,detail) in enumerate([
  ("9a377de5",(299,235,528,528),"A   YOLO26n","Hole and button hike"),
  ("44c2bec5",(411,253,528,528),"B   Faster R-CNN","Button hike and stain"),
  ("e41abe97",(441,298,528,528),"C   RF-DETR Nano","Button hike and broken button"),
- ("ce8c4885",(431,339,388,527),"D   Faster R-CNN","Stain on a clean pattern"),
- ("79654989",(397,186,528,528),"E   Faster R-CNN","Broken button plus extra labels"),
- ("a4b090f3",(333,247,620,465),"F   Faster R-CNN","Several marks flagged")]):
-    x=(j%3+.5)/3
-    y=.5 if j<3 else 0
+ ("79654989",(397,186,528,528),"D   Faster R-CNN","Broken button plus extra labels")]):
+    x=(j%2+.5)/2
+    y=.5 if j<2 else 0
     label(x,y+.463,title,9,True)
-    shot(key,[x-.159,y+.066,.318,.366],area)
-    label(x,y+.034,detail,7.6)
+    shot(key,[x-.175,y+.066,.35,.377],area)
+    label(x,y+.034,detail,9)
 save(7)

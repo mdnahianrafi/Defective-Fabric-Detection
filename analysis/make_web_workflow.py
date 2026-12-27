@@ -6,53 +6,47 @@ from PIL import Image
 
 def draw(result, out):
     photo = Image.open(io.BytesIO(base64.b64decode(result["image"])))
-    fig, ax = plt.subplots(figsize=(10, 7.1))
+    fig, ax = plt.subplots(figsize=(14, 3))
     fig.subplots_adjust(0, 0, 1, 1)
-    ax.set(xlim=(0,1000), ylim=(710,0))
+    ax.set(xlim=(0,1400), ylim=(300,0))
     ax.axis("off")
     ink, teal = "#16344a", "#006e62"
     def box(x,y,w,h,color):
         ax.add_patch(FancyBboxPatch((x,y),w,h,boxstyle="round,pad=0,rounding_size=9",fc=color,ec="none"))
     def text(x,y,t,size=12,color=ink):
         ax.text(x,y,t,ha="center",va="center",fontsize=size,color=color,weight="bold")
-    # Two views of the same browser, connected through the local Flask API.
-    for y in (50, 422):
-        box(10,y,425,246,ink)
-        box(19,y+9,407,222,"#f2f7f7")
-        box(204,y+240,38,28,ink)
-        box(151,y+263,144,9,ink)
-        ax.imshow(photo,interpolation="none",extent=(29,261,y+207,y+33),zorder=2)
-    text(222,24,"1   Upload a fabric photo",16)
-    text(222,395,"4   Review the result",16)
-    text(344,126,"Photo ready",12)
-    box(273,158,142,44,teal)
-    text(344,180,"Inspect photo",11,"white")
-    text(344,485,"Visible stains",12,"#943610")
+    # The browser sends one photo and receives the filtered detections.
+    for x in (5, 1065):
+        box(x,55,330,199,ink)
+        box(x+8,63,314,179,"#f2f7f7")
+        box(x+148,248,34,30,ink)
+        box(x+107,273,116,9,ink)
+        ax.imshow(photo,interpolation="none",extent=(x+16,x+216,224,74),zorder=2)
+    text(170,26,"1   Upload photo",20)
+    text(1230,26,"4   Review results",20)
+    text(274,117,"Ready",15)
+    box(229,145,90,43,teal)
+    text(274,166,"Inspect",14,"white")
+    text(1331,89,"Stains",16,ink)
     colors=["#8f381b","#125d5f","#50418d","#395e22"]
     for i,d in enumerate(result["detections"],1):
         a,b,c,e=d["box"]
-        x,y=29+a*232,455+b*174
+        x,y=1081+a*200,74+b*150
         for stroke,width in [("white",2.8),(colors[i-1],1.5)]:
-            ax.add_patch(Rectangle((x,y),(c-a)*232,(e-b)*174,fill=False,ec=stroke,lw=width,zorder=3))
+            ax.add_patch(Rectangle((x,y),(c-a)*200,(e-b)*150,fill=False,ec=stroke,lw=width,zorder=3))
         ax.text(x+2,y+2,str(i),va="top",fontsize=9,color="white",bbox=dict(fc=colors[i-1],ec="none",pad=1),zorder=4)
-        text(344,494+27*i,f"{i}     {d['score']:.2%}",12,colors[i-1])
-    box(615,50,375,618,"#eaf3f4")
-    text(803,88,"Local Flask server",17)
-    for y,title,lines in [
-        (126,"2   Prepare the photo",["Check the file and resize it","to fit a 640 × 640 canvas.","Pad the remaining space."]),
-        (382,"3   Run RF-DETR Nano",["Locate possible defects.","Assign a class and score","to each box. Keep boxes","scoring 25% or higher."])]:
-        box(634,y,337,225,"white")
-        text(803,y+39,title,15,teal)
+        text(1331,96+29*i,f"{i}  {d['score']:.2%}",13,colors[i-1])
+    box(407,5,586,281,"#eaf3f4")
+    text(700,29,"Local Flask server",19)
+    for center,title,lines in [
+        (548,"2   Prepare image",["Check the file.","Resize and pad","to 640 × 640 pixels."]),
+        (852,"3   RF-DETR Nano",["Locate defects and","score each box.","Keep scores at or","above the cutoff."])]:
+        box(center-128,55,256,199,"white")
+        text(center,85,title,17,teal)
         for j,line in enumerate(lines):
-            ax.text(803,y+86+30*j,line,ha="center",va="center",fontsize=13,color=ink)
-    text(802,637,"Map boxes to the original photo",12)
-    for start,end in [((438,175),(612,175)),((803,351),(803,382)),((612,544),(438,544))]:
-        ax.annotate("",xy=end,xytext=start,arrowprops=dict(arrowstyle="-|>",lw=2,color=teal,mutation_scale=16))
-    text(525,149,"POST /inspect",12,teal)
-    text(525,201,"Photo",12)
-    text(525,518,"API response",12,teal)
-    text(525,573,"Boxes, labels",12)
-    text(525,597,"and scores",12)
+            ax.text(center,125+32*j,line,ha="center",va="center",fontsize=16,color=ink)
+    for start,end in [(339,404),(678,722),(996,1061)]:
+        ax.annotate("",xy=(end,155),xytext=(start,155),arrowprops=dict(arrowstyle="-|>",lw=2.5,color=teal,mutation_scale=18))
     out.mkdir(exist_ok=True,parents=True)
     fig.savefig(out/"Fig6.pdf")
 
@@ -63,16 +57,16 @@ def compose(out):
     import fitz
     # Preserve the Matplotlib paths and the native pixels of both captures.
     with fitz.open() as doc:
-        page = doc.new_page(width=420, height=478)
+        page = doc.new_page(width=420, height=368)
         with fitz.open(stream=(out/"Fig6.pdf").read_bytes(), filetype="pdf") as source:
-            page.show_pdf_page(fitz.Rect(0, 0, 420, 209), source, 0)
+            page.show_pdf_page(fitz.Rect(0, 0, 420, 90), source, 0)
         panels = [(5, "upload", "A   Upload and preview"),
                   (215, "result", "B   Inspection result")]
         for left, name, title in panels:
             width = fitz.get_text_length(title, fontname="hebo", fontsize=10)
-            page.insert_text((left+100-width/2, 222), title,
+            page.insert_text((left+100-width/2, 110), title,
                              fontname="hebo", fontsize=10, color=(0.09, 0.2, 0.29))
-            page.insert_image(fitz.Rect(left, 228, left+200, 478),
+            page.insert_image(fitz.Rect(left, 118, left+200, 368),
                               filename=str(out/f"web-{name}.png"))
         (out/"Fig6.pdf").write_bytes(doc.tobytes(deflate=True))
         pix = page.get_pixmap(dpi=450)
